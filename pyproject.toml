@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-character-video-pipeline"
+version = "0.1.0"
+description = "2D image -> 3D character -> auto-rig -> text motion -> white-model video -> AI repaint, orchestrated locally with heavy stages on Colab/GPU."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.setuptools]
+packages = ["app", "app.providers", "app.stages", "app.backends"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

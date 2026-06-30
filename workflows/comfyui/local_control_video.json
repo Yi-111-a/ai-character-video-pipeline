@@ -1,0 +1,50 @@
+{
+  "_comment": "Template ComfyUI API-format workflow for video-to-video repaint. The orchestrator substitutes {{...}} placeholders at submit time (see app/workflow_params.py). Replace the node graph below with your installed control-video workflow (e.g. Wan VACE / Fun Control) exported via 'Save (API Format)'; keep the {{...}} placeholders on the matching inputs so the pipeline can drive it. This stub documents the required dynamic parameters and is NOT a runnable graph on its own.",
+  "_required_params": [
+    "reference_video", "character_image", "depth_video", "openpose_video",
+    "mask_video", "prompt", "negative_prompt", "seed", "width", "height", "output_dir"
+  ],
+  "1": {
+    "class_type": "LoadVideo",
+    "inputs": {"video": "{{reference_video}}"},
+    "_meta": {"title": "white-model reference video"}
+  },
+  "2": {
+    "class_type": "LoadImage",
+    "inputs": {"image": "{{character_image}}"},
+    "_meta": {"title": "character reference image"}
+  },
+  "3": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {"text": "{{prompt}}", "clip": ["10", 1]},
+    "_meta": {"title": "positive prompt"}
+  },
+  "4": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {"text": "{{negative_prompt}}", "clip": ["10", 1]},
+    "_meta": {"title": "negative prompt"}
+  },
+  "5": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": "{{seed}}", "steps": 20, "cfg": 6.0,
+      "sampler_name": "euler", "scheduler": "normal", "denoise": 0.75,
+      "model": ["10", 0], "positive": ["3", 0], "negative": ["4", 0],
+      "latent_image": ["1", 0]
+    },
+    "_meta": {"title": "sampler"}
+  },
+  "9": {
+    "class_type": "VHS_VideoCombine",
+    "inputs": {
+      "frame_rate": 24, "format": "video/h264-mp4",
+      "filename_prefix": "ai_repaint", "images": ["5", 0]
+    },
+    "_meta": {"title": "encode output mp4"}
+  },
+  "10": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {"ckpt_name": "REPLACE_WITH_YOUR_VIDEO_MODEL.safetensors"},
+    "_meta": {"title": "video model checkpoint"}
+  }
+}

@@ -1,0 +1,71 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# ---- Virtual envs ----
+.venv/
+venv/
+env/
+.conda/
+
+# ---- Model weights (NEVER commit - rule #20) ----
+models/
+*.ckpt
+*.safetensors
+*.pth
+*.pt
+*.bin
+*.onnx
+*.gguf
+*.splat
+*.ply
+
+# ---- Run artifacts / job outputs ----
+runs/
+*.glb
+*.fbx
+*.obj
+*.blend
+*.blend1
+
+# ---- Evidence: keep reports/structure, ignore heavy media ----
+evidence/**/*.mp4
+evidence/**/*.mov
+evidence/**/*.png
+evidence/**/*.jpg
+evidence/**/*.npz
+!evidence/**/.gitkeep
+!evidence/**/*.json
+!evidence/**/*.md
+
+# ---- Fetched binary tools (ffmpeg etc.) ----
+tools/
+
+# ---- Media / large temp ----
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.npz
+tmp/
+scratch/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Secrets ----
+.env
+*.key
+secrets.yaml

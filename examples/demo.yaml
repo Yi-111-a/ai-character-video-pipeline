@@ -1,0 +1,31 @@
+# End-to-end demo config (SPEC.md s.18).
+#
+# Runs with NO assets and NO GPU: the input stage writes a labelled placeholder,
+# and the geometry/rigging/motion stages fall back to the clearly-labelled
+# synthetic providers, so the full orchestration + Blender white-model render
+# runs on any machine. On a GPU host (Colab) set providers.* to the real models
+# and input.image to a real character image to get real results.
+
+input:
+  mode: upload
+  image: ""            # leave empty -> synthetic placeholder (demo only)
+
+motion:
+  prompt: "character walks forward two steps, stops, turns around and waves at the camera"
+  duration_seconds: 3
+  fps: 24
+  seed: 1234
+
+camera:
+  prompt: "fixed full body shot, slight push in at the end"
+
+render:
+  prompt: >
+    ultra realistic cinematic shot, a young woman in a black trench coat,
+    ruins at dusk, warm orange rim light, real fabric, stable character identity
+  negative_prompt: >
+    extra limbs, deformed fingers, character flicker, clothing change, face change,
+    camera shake, low quality, text, watermark
+  width: 512
+  height: 384
+  mode: local

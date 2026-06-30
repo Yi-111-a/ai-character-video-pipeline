@@ -1,0 +1,46 @@
+# Model manifest (SPEC.md s.6). The downloader (app/models.py, `python -m app
+# install-models`) reads this, downloads any missing model into models/<local_dir>
+# via huggingface_hub (resumable, HF_TOKEN-aware), and records revision/size/path.
+# Models are NEVER committed to git (.gitignore). Repos marked TODO must be set to
+# a concrete, license-checked repo on the GPU host before that provider is used.
+
+models:
+  triposr:
+    provider: huggingface
+    repo: "stabilityai/TripoSR"
+    revision: ""
+    local_dir: "TripoSR"
+    min_free_gb: 5
+    license_checked: false        # MIT; verify before use
+
+  hunyuan3d:
+    provider: huggingface
+    repo: "tencent/Hunyuan3D-2mini"
+    revision: ""
+    local_dir: "Hunyuan3D-2mini"
+    min_free_gb: 20
+    license_checked: false        # Tencent Hunyuan community license; verify + region
+
+  rigging:
+    provider: huggingface
+    repo: "VAST-AI/UniRig"         # verify exact repo id on host
+    revision: ""
+    local_dir: "UniRig"
+    min_free_gb: 5
+    license_checked: false
+
+  motion:
+    provider: huggingface
+    repo: ""                        # TODO: set after on-host verification (DECISIONS.md)
+    revision: ""
+    local_dir: "text2motion"
+    min_free_gb: 5
+    license_checked: false
+
+  comfyui_video:
+    provider: local_or_partner
+    repo: ""                        # e.g. Wan2.1 VACE / Fun Control weights (set on host)
+    revision: ""
+    local_dir: "comfyui_video"
+    min_free_gb: 40
+    license_checked: false

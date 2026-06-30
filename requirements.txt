@@ -1,0 +1,9 @@
+# Local orchestration dependencies (light; run on the laptop that drives the
+# pipeline). Heavy GPU model deps live in requirements-colab.txt and install on
+# the GPU host. Blender and ffmpeg are external tools (see scripts/install.*).
+pyyaml>=6.0
+pillow>=10.0
+numpy>=1.24
+requests>=2.31
+trimesh>=4.0
+pytest>=7.4

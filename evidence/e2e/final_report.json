@@ -1,0 +1,22 @@
+{
+  "job_id": "demo001",
+  "final_kind": "reference_only",
+  "final_video": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\artifacts\\final_video.mp4",
+  "artifacts": {
+    "input_image": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\input\\input_placeholder.png",
+    "image_normalized": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\input\\image_normalized.png",
+    "mesh_raw": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\geometry\\character_raw.obj",
+    "mesh_clean": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\mesh_clean\\character_clean.glb",
+    "mesh_qc": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\mesh_clean\\mesh_qc.json",
+    "skeleton_json": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\rigging\\skeleton.json",
+    "motion_json": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\motion\\motion_selected.json",
+    "motion_npz": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\motion\\motion_selected.npz",
+    "animated_blend": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\retarget\\animated_character.blend",
+    "animated_glb": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\retarget\\animated_character.glb",
+    "retarget_report": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\retarget\\retarget_report.json",
+    "reference_rgb_mp4": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\reference_render\\reference_rgb.mp4",
+    "reference_mask_mp4": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\reference_render\\reference_mask.mp4",
+    "camera_json": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\stages\\reference_render\\camera.json",
+    "final_video": "C:\\Users\\yiyin\\Desktop\\\u5de5\u4f5c\u6d41\\runs\\demo001\\artifacts\\final_video.mp4"
+  }
+}

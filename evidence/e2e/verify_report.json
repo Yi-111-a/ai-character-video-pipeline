@@ -1,0 +1,241 @@
+{
+  "job_id": "demo001",
+  "state": "EXPORTED",
+  "passed": 37,
+  "total": 37,
+  "ok": true,
+  "checks": [
+    {
+      "check": "job.state advanced past CREATED",
+      "ok": true,
+      "detail": "EXPORTED"
+    },
+    {
+      "check": "artifact:input_image exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\input\\input_placeholder.png"
+    },
+    {
+      "check": "artifact:input_image size>=256",
+      "ok": true,
+      "detail": 6115
+    },
+    {
+      "check": "artifact:image_normalized exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\input\\image_normalized.png"
+    },
+    {
+      "check": "artifact:image_normalized size>=256",
+      "ok": true,
+      "detail": 6115
+    },
+    {
+      "check": "artifact:mesh_raw exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\geometry\\character_raw.obj"
+    },
+    {
+      "check": "artifact:mesh_raw size>=256",
+      "ok": true,
+      "detail": 7271
+    },
+    {
+      "check": "artifact:mesh_raw reimport",
+      "ok": true,
+      "detail": {
+        "reimport": true,
+        "vertices": 136
+      }
+    },
+    {
+      "check": "artifact:mesh_clean exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\mesh_clean\\character_clean.glb"
+    },
+    {
+      "check": "artifact:mesh_clean size>=256",
+      "ok": true,
+      "detail": 12528
+    },
+    {
+      "check": "artifact:mesh_clean reimport",
+      "ok": true,
+      "detail": {
+        "reimport": true,
+        "vertices": 432
+      }
+    },
+    {
+      "check": "artifact:mesh_qc exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\mesh_clean\\mesh_qc.json"
+    },
+    {
+      "check": "artifact:mesh_qc size>=20",
+      "ok": true,
+      "detail": 221
+    },
+    {
+      "check": "artifact:skeleton_json exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\rigging\\skeleton.json"
+    },
+    {
+      "check": "artifact:skeleton_json size>=20",
+      "ok": true,
+      "detail": 3472
+    },
+    {
+      "check": "artifact:motion_json exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\motion\\motion_selected.json"
+    },
+    {
+      "check": "artifact:motion_json size>=20",
+      "ok": true,
+      "detail": 33989
+    },
+    {
+      "check": "artifact:motion_npz exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\motion\\motion_selected.npz"
+    },
+    {
+      "check": "artifact:motion_npz size>=256",
+      "ok": true,
+      "detail": 1644
+    },
+    {
+      "check": "artifact:animated_blend exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\retarget\\animated_character.blend"
+    },
+    {
+      "check": "artifact:animated_blend size>=256",
+      "ok": true,
+      "detail": 821186
+    },
+    {
+      "check": "artifact:animated_glb exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\retarget\\animated_character.glb"
+    },
+    {
+      "check": "artifact:animated_glb size>=256",
+      "ok": true,
+      "detail": 49780
+    },
+    {
+      "check": "artifact:animated_glb reimport",
+      "ok": true,
+      "detail": {
+        "reimport": true,
+        "vertices": 432
+      }
+    },
+    {
+      "check": "artifact:retarget_report exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\retarget\\retarget_report.json"
+    },
+    {
+      "check": "artifact:retarget_report size>=20",
+      "ok": true,
+      "detail": 484
+    },
+    {
+      "check": "artifact:reference_rgb_mp4 exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\reference_render\\reference_rgb.mp4"
+    },
+    {
+      "check": "artifact:reference_rgb_mp4 size>=256",
+      "ok": true,
+      "detail": 115124
+    },
+    {
+      "check": "artifact:reference_rgb_mp4 decodes",
+      "ok": true,
+      "detail": {
+        "probed": true,
+        "width": 512,
+        "height": 384,
+        "avg_frame_rate": "24/1",
+        "duration": "3.000000",
+        "nb_read_frames": "72"
+      }
+    },
+    {
+      "check": "artifact:reference_mask_mp4 exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\reference_render\\reference_mask.mp4"
+    },
+    {
+      "check": "artifact:reference_mask_mp4 size>=256",
+      "ok": true,
+      "detail": 111810
+    },
+    {
+      "check": "artifact:reference_mask_mp4 decodes",
+      "ok": true,
+      "detail": {
+        "probed": true,
+        "width": 512,
+        "height": 384,
+        "avg_frame_rate": "24/1",
+        "duration": "3.000000",
+        "nb_read_frames": "72"
+      }
+    },
+    {
+      "check": "artifact:camera_json exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\reference_render\\camera.json"
+    },
+    {
+      "check": "artifact:camera_json size>=20",
+      "ok": true,
+      "detail": 218
+    },
+    {
+      "check": "artifact:final_video exists",
+      "ok": true,
+      "detail": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\artifacts\\final_video.mp4"
+    },
+    {
+      "check": "artifact:final_video size>=256",
+      "ok": true,
+      "detail": 115124
+    },
+    {
+      "check": "artifact:final_video decodes",
+      "ok": true,
+      "detail": {
+        "probed": true,
+        "width": 512,
+        "height": 384,
+        "avg_frame_rate": "24/1",
+        "duration": "3.000000",
+        "nb_read_frames": "72"
+      }
+    }
+  ],
+  "artifacts": {
+    "input_image": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\input\\input_placeholder.png",
+    "image_normalized": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\input\\image_normalized.png",
+    "mesh_raw": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\geometry\\character_raw.obj",
+    "mesh_clean": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\mesh_clean\\character_clean.glb",
+    "mesh_qc": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\mesh_clean\\mesh_qc.json",
+    "skeleton_json": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\rigging\\skeleton.json",
+    "motion_json": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\motion\\motion_selected.json",
+    "motion_npz": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\motion\\motion_selected.npz",
+    "animated_blend": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\retarget\\animated_character.blend",
+    "animated_glb": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\retarget\\animated_character.glb",
+    "retarget_report": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\retarget\\retarget_report.json",
+    "reference_rgb_mp4": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\reference_render\\reference_rgb.mp4",
+    "reference_mask_mp4": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\reference_render\\reference_mask.mp4",
+    "camera_json": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\stages\\reference_render\\camera.json",
+    "final_video": "C:\\Users\\yiyin\\Desktop\\工作流\\runs\\demo001\\artifacts\\final_video.mp4"
+  }
+}

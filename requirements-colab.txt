@@ -1,0 +1,28 @@
+# GPU-host (Colab) dependencies. Install AFTER the CUDA build of torch that
+# matches the host (Colab already ships a CUDA torch, so usually skip the torch
+# line there). The model-specific packages (TripoSR / Hunyuan3D / UniRig / the
+# text-to-motion engine) are installed from their upstream repos in the Colab
+# notebook because their pins are host-specific -- see notebooks/run_pipeline_colab.ipynb.
+
+# --- core (same as local) ---
+pyyaml>=6.0
+pillow>=10.0
+numpy>=1.24
+requests>=2.31
+trimesh>=4.0
+
+# --- model hub + background removal ---
+huggingface_hub>=0.23
+rembg>=2.0
+onnxruntime>=1.17
+
+# --- torch (Colab usually preinstalls a matching CUDA build; install only if missing) ---
+# torch
+# torchvision
+
+# --- geometry / rigging / motion packages are installed from upstream in the
+#     notebook, e.g.:
+#   pip install git+https://github.com/VAST-AI-Research/TripoSR
+#   pip install git+https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+#   (UniRig / text-to-motion: clone + follow upstream README, then set
+#    providers.* and MODEL_MANIFEST.yaml on the host)

@@ -1,0 +1,93 @@
+{
+  "os": {
+    "system": "Windows",
+    "release": "10",
+    "version": "10.0.26200",
+    "machine": "AMD64"
+  },
+  "python": {
+    "version": "3.11.9",
+    "executable": "C:\\Users\\yiyin\\Desktop\\工作流\\.venv\\Scripts\\python.exe"
+  },
+  "gpu": {
+    "available": true,
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "vram_total_mb": 8188,
+        "vram_free_mb": 7036,
+        "driver": "610.47"
+      }
+    ],
+    "raw": "NVIDIA GeForce RTX 4060 Laptop GPU, 8188, 7036, 610.47"
+  },
+  "cuda": {
+    "nvcc": null,
+    "nvcc_version": null
+  },
+  "disk": {
+    "repo": {
+      "path": "C:\\Users\\yiyin\\Desktop\\工作流",
+      "free_gb": 207.8,
+      "total_gb": 477.0
+    }
+  },
+  "tools": {
+    "git": "C:\\Program Files\\Git\\mingw64\\bin\\git.EXE",
+    "ffmpeg": null,
+    "docker": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.EXE",
+    "conda": null,
+    "blender": "C:\\tmp\\blender-4.5.10-portable\\blender-4.5.10-windows-x64\\blender.exe",
+    "blender_version": "Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:33:42)"
+  },
+  "comfyui": {
+    "url": "http://127.0.0.1:8188",
+    "reachable": false
+  },
+  "providers": {
+    "comfyui:local_control_video": {
+      "available": false,
+      "reason": "ComfyUI server @ http://127.0.0.1:8188"
+    },
+    "geometry:hunyuan3d": {
+      "available": false,
+      "reason": "CUDA torch not available"
+    },
+    "geometry:synthetic": {
+      "available": true,
+      "reason": "ok"
+    },
+    "geometry:triposr": {
+      "available": false,
+      "reason": "CUDA torch not available"
+    },
+    "image:comfyui_image": {
+      "available": false,
+      "reason": "ComfyUI server @ http://127.0.0.1:8188"
+    },
+    "image:http_api": {
+      "available": false,
+      "reason": "set IMAGE_API_URL (+ IMAGE_API_KEY) to enable"
+    },
+    "motion:synthetic": {
+      "available": true,
+      "reason": "ok"
+    },
+    "motion:text2motion": {
+      "available": false,
+      "reason": "set motion.engine_cmd to your text-to-motion CLI (configured on the GPU host; see DECISIONS.md)"
+    },
+    "rigging:accurig": {
+      "available": false,
+      "reason": "AccuRIG is a GUI tool; only the import adapter is automatable"
+    },
+    "rigging:synthetic": {
+      "available": true,
+      "reason": "ok"
+    },
+    "rigging:unirig": {
+      "available": false,
+      "reason": "torch not available"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+# Default configuration. A user config (e.g. examples/demo.yaml) is deep-merged
+# on top of this. See SPEC.md for the meaning of every field.
+
+orchestrator:
+  allow_synthetic_fallback: true   # use clearly-labelled synthetic providers when
+                                    # a real GPU provider is unavailable on this host
+
+# Which implementation each stage uses. On a laptop these resolve to the
+# synthetic fallback; on a GPU host (Colab) set them to the real providers.
+providers:
+  image: http_api          # text->image (only used when input.mode == generate)
+  gaussian: null           # optional TripoSplat preview; null = skip
+  geometry: hunyuan3d      # image->mesh   (falls back to synthetic off-GPU)
+  rigging: unirig          # auto-rig      (falls back to synthetic off-GPU)
+  motion: text2motion      # text->motion  (falls back to synthetic off-GPU)
+  ai_render: local_control_video   # ComfyUI video-to-video
+
+input:
+  mode: upload             # upload | generate
+  image: ""
+  prompt: ""
+  negative_prompt: ""
+  seed: 0
+  width: 768
+  height: 1024
+
+geometry:
+  low_vram: true
+  steps: 30
+  octree_resolution: 256
+  mc_resolution: 256
+  seed: 1234
+
+mesh:
+  target_faces: 50000
+  target_height_m: 1.7
+
+rigging:
+  character_type: humanoid
+
+motion:
+  prompt: "character walks forward, stops, turns around and waves"
+  duration_seconds: 4
+  fps: 24
+  seed: 1234
+  num_samples: 4
+  # engine_cmd: "python /path/to/text2motion/run.py --prompt {prompt} --out {out}"
+
+camera:
+  prompt: "fixed full body shot, slight push in at the end"
+
+render:
+  prompt: "cinematic, a person, realistic cloth, stable identity"
+  negative_prompt: "extra limbs, deformed fingers, flicker, watermark, text"
+  width: 768
+  height: 432
+  mode: local              # local | api
+  passes: "rgb,mask"
+
+comfyui:
+  url: "http://127.0.0.1:8188"
+  workflow: local_control_video
+  max_wait_s: 3600
+
+models:
+  triposr:
+    repo: "stabilityai/TripoSR"
+  hunyuan3d:
+    repo: "tencent/Hunyuan3D-2mini"
